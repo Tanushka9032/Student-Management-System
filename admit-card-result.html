@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SMS - Admit Card Result</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="admit-card-result-page">
+    <div class="dashboard-layout">
+      <aside class="sidebar">
+        <div class="brand" onclick="location.href='dashboard.html'">
+          <div class="brand-icon">🎓</div>
+          <span>SMS</span>
+        </div>
+        <nav class="sidebar-nav">
+          <div class="nav-item" onclick="location.href='attendance.html'">
+            Attendance
+          </div>
+          <div class="nav-item active" onclick="location.href='admit-card.html'">
+            Admit Card
+          </div>
+          <div class="nav-item" onclick="location.href='events.html'">
+            Events
+          </div>
+          <div class="nav-item" onclick="location.href='fees.html'">
+            Fees
+          </div>
+          <div class="nav-item" onclick="location.href='feedback.html'">
+            Feedback
+          </div>
+        </nav>
+      </aside>
+      <main class="main">
+        <div class="top-bar">
+          <div class="search-box">
+            <input placeholder="Search" />
+          </div>
+          <button class="profile-btn" onclick="location.href='profile.html'">
+            <span class="profile-icon">👤</span>
+            Profile
+          </button>
+        </div>
+        
+        <div class="admit-card-container">
+          <img src="assets/admit-card-result.png" alt="Admit Card" class="admit-card-image" />
+        </div>
+      </main>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>

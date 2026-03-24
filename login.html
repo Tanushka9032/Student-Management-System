@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SMS - Login</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="login-page">
+    <div class="split-layout">
+      <section class="split-left">
+        <div class="brand">
+          <div class="brand-icon">🎓</div>
+          <span>SMS</span>
+        </div>
+        <h1>
+          Welcome
+          <span>Back.!</span>
+        </h1>
+      </section>
+      <section class="split-right">
+        <div class="auth-card">
+          <h2>Login Account</h2>
+          <form id="login-form">
+            <div class="field-group">
+              <label for="login-email">Email Address</label>
+              <input
+                id="login-email"
+                name="email"
+                type="email"
+                placeholder="Enter Your Email"
+              />
+            </div>
+            <div class="field-group">
+              <label for="login-password">Password</label>
+              <input
+                id="login-password"
+                name="password"
+                type="password"
+                placeholder="Enter Your Password"
+              />
+            </div>
+            <p class="muted">
+              <a href="forgot.html">Forgot Password?</a>
+            </p>
+            <button type="submit" class="primary-btn">Login</button>
+            <p class="muted">
+              Don't Have an Account
+              <a href="index.html">SignUp</a>
+            </p>
+          </form>
+          <div class="social-row">
+            <button class="social-btn social-google">G Google</button>
+            <button class="social-btn social-facebook">f Facebook</button>
+          </div>
+          <p id="login-message" class="muted"></p>
+        </div>
+      </section>
+    </div>
+    <script src="main.js"></script>
+  </body>
+  </html>
+

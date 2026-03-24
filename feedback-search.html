@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SMS - Feedback Search</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="dashboard-layout">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-icon">🎓</div>
+          <span>SMS</span>
+        </div>
+        <div class="nav-item" onclick="location.href='attendance.html'">
+          Attendance
+        </div>
+        <div class="nav-item" onclick="location.href='admit-card.html'">
+          Admit Card
+        </div>
+        <div class="nav-item">Events</div>
+        <div class="nav-item" onclick="location.href='fees-search.html'">
+          Fees
+        </div>
+        <div class="nav-item active">Feedback</div>
+      </aside>
+      <main class="main">
+        <div class="top-bar">
+          <div class="search-box">
+            <input placeholder="Search" />
+          </div>
+          <div style="display: flex; align-items: center; gap: 0.75rem">
+            <span>Profile</span>
+            <div
+              style="
+                width: 38px;
+                height: 38px;
+                border-radius: 50%;
+                background: #e4d5ff;
+              "
+            ></div>
+          </div>
+        </div>
+
+        <section class="admit-section">
+          <h3>Feedback</h3>
+          <div class="attendance-filters">
+            <div class="field-group">
+              <label>Academic Year</label>
+              <input value="2025-2026" />
+            </div>
+            <div class="field-group">
+              <label>Semester</label>
+              <input value="4" />
+            </div>
+            <div class="field-group">
+              <label>Class</label>
+              <input value="Bachelor of Technology" />
+            </div>
+          </div>
+          <button
+            class="primary-btn"
+            style="width: 180px; margin-top: 1.2rem"
+            onclick="location.href='feedback.html'"
+          >
+            Search
+          </button>
+        </section>
+
+        <hr style="margin: 2rem 0 1.5rem; border: none; border-top: 1px solid #e4e2f0" />
+      </main>
+    </div>
+  </body>
+  </html>
+

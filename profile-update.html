@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SMS - Update Profile</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="profile-wrapper">
+      <button
+        class="profile-back-btn"
+        onclick="location.href='profile.html'"
+      >
+        Back
+      </button>
+      <div class="profile-card">
+        <h2>MY PROFILE</h2>
+        <div class="profile-avatar">🎓</div>
+        <p class="profile-name-main" id="profile-name"></p>
+        <p id="profile-course"></p>
+        <p id="profile-roll"></p>
+        <p id="profile-college">
+          School of Engineering &amp; Technology , Vizianagaram
+        </p>
+        <form id="profile-form" style="margin-top: 1.5rem">
+          <div class="field-group">
+            <label for="pf-name">Update Name</label>
+            <input id="pf-name" name="name" placeholder="Enter new name" />
+          </div>
+          <div class="field-group">
+            <label for="pf-course">Update Course</label>
+            <input id="pf-course" name="course" placeholder="Enter course" />
+          </div>
+          <div class="field-group">
+            <label for="pf-sem">Update Semester</label>
+            <input id="pf-sem" name="semester" placeholder="Enter semester" />
+          </div>
+          <button type="submit" class="primary-btn">Update</button>
+          <p id="profile-message" class="muted"></p>
+        </form>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+  </html>
+

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SMS - Fees</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="dashboard-layout">
+      <aside class="sidebar">
+        <div class="brand" onclick="location.href='dashboard.html'">
+          <div class="brand-icon">🎓</div>
+          <span>SMS</span>
+        </div>
+        <div class="nav-item" onclick="location.href='attendance.html'">
+          Attendance
+        </div>
+        <div class="nav-item" onclick="location.href='admit-card.html'">
+          Admit Card
+        </div>
+        <div class="nav-item">Events</div>
+        <div class="nav-item active">Fees</div>
+        <div class="nav-item">Feedback</div>
+      </aside>
+      <main class="main">
+        <div class="top-bar">
+          <div class="search-box">
+            <input placeholder="Search" />
+          </div>
+          <div style="display: flex; align-items: center; gap: 0.75rem; cursor: pointer;" onclick="location.href='profile.html'">
+            <span>Profile</span>
+            <div
+              style="
+                width: 38px;
+                height: 38px;
+                border-radius: 50%;
+                background: #e4d5ff;
+              "
+            ></div>
+          </div>
+        </div>
+
+        <h2 style="text-align: center; margin-bottom: 1.5rem">Fees</h2>
+
+        <section class="fees-header-card">
+          <div class="fees-avatar">🎓</div>
+          <div class="fees-header-text">
+            <p><strong>SAHUKARI TANUSHKA</strong></p>
+            <p>Programme : B.Tech in Computer Science and Engineering</p>
+            <p>Division : Sec A</p>
+            <p>Roll No. : 241801390007</p>
+            <p>Class : Bachelor of Technology in Computer Science Engineering</p>
+            <p>Application No. : SETV24299</p>
+            <p>Admission No. : 23241839M113326</p>
+          </div>
+        </section>
+
+        <section class="fees-summary-card">
+          <div class="fees-summary-row">
+            <div class="fees-summary-item">
+              <div class="fees-summary-icon">🎓</div>
+              <span>Academic</span>
+            </div>
+            <div class="fees-summary-item">
+              <div class="fees-summary-icon">🏠</div>
+              <span>Hostel</span>
+            </div>
+            <div class="fees-summary-item">
+              <div class="fees-summary-icon">🚌</div>
+              <span>Transport</span>
+            </div>
+            <div class="fees-summary-item">
+              <div class="fees-summary-icon">⚖️</div>
+              <span>Total Amount</span>
+            </div>
+          </div>
+          <div class="fees-summary-amounts">
+            <span>105000</span>
+            <span>0</span>
+            <span>0</span>
+            <span>105000</span>
+          </div>
+        </section>
+
+        <section class="fees-detail-table">
+          <table>
+            <thead>
+              <tr>
+                <th style="width: 80px">Sr.No.</th>
+                <th>Head Name</th>
+                <th style="width: 160px; text-align: right">Amount</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>Opening (Dr)</td>
+                <td style="text-align: right">45000</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>ACADEMIC FEES</td>
+                <td style="text-align: right">60000</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="fees-totals">
+            <p><strong>Total Applicable Fee :</strong> 60000</p>
+            <p><strong>Amount to Pay :</strong> 105000</p>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+  </html>
+

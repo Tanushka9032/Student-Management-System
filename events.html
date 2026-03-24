@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SMS - Events</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="dashboard-layout">
+      <aside class="sidebar">
+        <div class="brand" onclick="location.href='dashboard.html'">
+          <div class="brand-icon">🎓</div>
+          <span>SMS</span>
+        </div>
+        <div class="nav-item" onclick="location.href='attendance.html'">
+          Attendance
+        </div>
+        <div class="nav-item" onclick="location.href='admit-card.html'">
+          Admit Card
+        </div>
+        <div class="nav-item active" onclick="location.href='events.html'">
+          Events
+        </div>
+        <div class="nav-item" onclick="location.href='fees-search.html'">
+          Fees
+        </div>
+        <div class="nav-item" onclick="location.href='feedback-search.html'">
+          Feedback
+        </div>
+      </aside>
+      <main class="main">
+        <div class="top-bar">
+          <div class="search-box">
+            <input placeholder="Search" />
+          </div>
+          <div>
+            <button id="logout-btn" class="primary-btn" style="width: auto">
+              LOG OUT
+            </button>
+            <button class="profile-btn" onclick="location.href='profile.html'">
+              <span class="profile-icon">👤</span>
+              Profile
+            </button>
+          </div>
+        </div>
+        
+        <section class="events-section">
+          <div class="events-header">
+            <h2>UpComing Events</h2>
+            <h1>Hackathons</h1>
+          </div>
+          
+          <div class="carousel-container">
+            <div class="carousel-track">
+              <div class="carousel-slide active">
+                <img src="assets/event1.jpg" alt="Event 1" />
+                <div class="event-overlay">
+                  <h3>Tech Innovation Summit</h3>
+                  <p>March 25, 2026</p>
+                </div>
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/event2.jpg" alt="Event 2" />
+                <div class="event-overlay">
+                  <h3>Coding Challenge Weekend</h3>
+                  <p>April 2, 2026</p>
+                </div>
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/event3.jpg" alt="Event 3" />
+                <div class="event-overlay">
+                  <h3>AI Workshop Series</h3>
+                  <p>April 10, 2026</p>
+                </div>
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/event4.jpg" alt="Event 4" />
+                <div class="event-overlay">
+                  <h3>Startup Pitch Day</h3>
+                  <p>April 15, 2026</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="carousel-indicators">
+              <button class="indicator active" data-slide="0"></button>
+              <button class="indicator" data-slide="1"></button>
+              <button class="indicator" data-slide="2"></button>
+              <button class="indicator" data-slide="3"></button>
+            </div>
+          </div>
+        </section>
+        
+        <section class="events-for-you-section">
+          <div class="events-for-you-header">
+            <h1>Events For You</h1>
+            <div class="event-filters">
+              <button class="filter-button active">Today</button>
+              <button class="filter-button">UpComing</button>
+              <button class="filter-button">month end</button>
+            </div>
+          </div>
+          <div class="event-cards-container">
+            <div class="event-card">
+              <img src="assets/christmas.jpg" alt="Christmas Event">
+              <h3>Christmas</h3>
+            </div>
+            <div class="event-card">
+              <img src="assets/newyear.jpg" alt="New Year Event">
+              <h3>NEW YEAR</h3>
+            </div>
+            <div class="event-card">
+              <img src="assets/pongal.jpg" alt="Pongal Event">
+              <h3>PONGAL</h3>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="main.js"></script>
+    <script>
+      // Carousel functionality
+      let currentSlide = 0;
+      const slides = document.querySelectorAll('.carousel-slide');
+      const indicators = document.querySelectorAll('.indicator');
+      const totalSlides = slides.length;
+
+      function showSlide(index) {
+        // Hide all slides
+        slides.forEach(slide => slide.classList.remove('active'));
+        indicators.forEach(indicator => indicator.classList.remove('active'));
+        
+        // Show current slide
+        slides[index].classList.add('active');
+        indicators[index].classList.add('active');
+      }
+
+      function nextSlide() {
+        currentSlide = (currentSlide + 1) % totalSlides;
+        showSlide(currentSlide);
+      }
+
+      // Auto-advance carousel
+      setInterval(nextSlide, 3000); // Change every 3 seconds
+
+      // Manual control
+      indicators.forEach((indicator, index) => {
+        indicator.addEventListener('click', () => {
+          currentSlide = index;
+          showSlide(currentSlide);
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SMS - Feedback</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="dashboard-layout">
+      <aside class="sidebar">
+        <div class="brand" onclick="location.href='dashboard.html'">
+          <div class="brand-icon">🎓</div>
+          <span>SMS</span>
+        </div>
+        <div class="nav-item" onclick="location.href='attendance.html'">
+          Attendance
+        </div>
+        <div class="nav-item" onclick="location.href='admit-card.html'">
+          Admit Card
+        </div>
+        <div class="nav-item">Events</div>
+        <div class="nav-item" onclick="location.href='fees-search.html'">
+          Fees
+        </div>
+        <div class="nav-item active">Feedback</div>
+      </aside>
+      <main class="main">
+        <div class="top-bar">
+          <div class="search-box">
+            <input placeholder="Search" />
+          </div>
+          <div style="display: flex; align-items: center; gap: 0.75rem; cursor: pointer;" onclick="location.href='profile.html'">
+            <span>Profile</span>
+            <div
+              style="
+                width: 38px;
+                height: 38px;
+                border-radius: 50%;
+                background: #e4d5ff;
+              "
+            ></div>
+          </div>
+        </div>
+
+        <h2 style="text-align: center; margin-bottom: 2rem">Feedback</h2>
+
+        <section class="feedback-section">
+          <div class="feedback-row">
+            <div class="feedback-label">
+              <div class="feedback-icon">🎓</div>
+              <div>
+                <strong>COURSE Feedback</strong>
+              </div>
+            </div>
+            <div class="feedback-input-group">
+              <label>Enter your opinion :</label>
+              <textarea rows="3"></textarea>
+            </div>
+          </div>
+
+          <div class="feedback-row">
+            <div class="feedback-label">
+              <div class="feedback-icon">🏠</div>
+              <div>
+                <strong>HOSTEL Feedback</strong>
+              </div>
+            </div>
+            <div class="feedback-input-group">
+              <label>Enter your opinion:</label>
+              <textarea rows="3"></textarea>
+            </div>
+          </div>
+
+          <div style="text-align: center; margin-top: 2rem">
+            <button
+              class="primary-btn"
+              style="width: 180px"
+              onclick="location.href='feedback-success.html'"
+            >
+              Submit
+            </button>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+  </html>
+

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SMS - Forgot Password</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="split-layout">
+      <section class="split-left forgot-bg">
+        <div class="brand">
+          <div class="brand-icon">🎓</div>
+          <span>SMS</span>
+        </div>
+      </section>
+      <section class="split-right">
+        <div class="auth-card">
+          <h2>Forgot Password</h2>
+          <form id="forgot-form">
+            <div class="field-group">
+              <label for="fp-email">Email</label>
+              <input
+                id="fp-email"
+                name="email"
+                type="email"
+                placeholder="Enter Your Email Address"
+              />
+            </div>
+            <div class="field-group">
+              <label for="fp-new">Enter New Password</label>
+              <input
+                id="fp-new"
+                name="newPassword"
+                type="password"
+                placeholder="Enter your Password"
+              />
+            </div>
+            <div class="field-group">
+              <label for="fp-confirm">Confirm Password</label>
+              <input
+                id="fp-confirm"
+                type="password"
+                placeholder="Enter your Password"
+              />
+            </div>
+            <button type="submit" class="primary-btn">Next →</button>
+            <p class="muted">
+              Remembered password?
+              <a href="login.html">Back to login</a>
+            </p>
+          </form>
+          <p id="forgot-message" class="muted"></p>
+        </div>
+      </section>
+    </div>
+    <script src="main.js"></script>
+  </body>
+  </html>
+

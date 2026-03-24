@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SMS - Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="dashboard-layout">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-icon">🎓</div>
+          <span>SMS</span>
+        </div>
+        <div class="nav-item active" onclick="location.href='attendance.html'">
+          Attendance
+        </div>
+        <div class="nav-item" onclick="location.href='admit-card.html'">
+          Admit Card
+        </div>
+        <div class="nav-item" onclick="location.href='events.html'">
+          Events
+        </div>
+        <div class="nav-item" onclick="location.href='fees-search.html'">
+          Fees
+        </div>
+        <div class="nav-item" onclick="location.href='feedback-search.html'">
+          Feedback
+        </div>
+      </aside>
+      <main class="main">
+        <div class="top-bar">
+          <div class="search-box">
+            <input placeholder="Search" />
+          </div>
+          <div>
+            <button id="logout-btn" class="primary-btn" style="width: auto">
+              LOG OUT
+            </button>
+            <button
+              id="profile-btn"
+              class="primary-btn"
+              style="width: auto; margin-left: 0.5rem; background: #f7f7ff; color: #333"
+            >
+              Profile
+            </button>
+          </div>
+        </div>
+        <section id="home-section">
+          <div class="status-card">
+            <h3>Welcome to SMS</h3>
+            <p>
+              maintain student records, academic details, and administrative
+              processes efficiently.
+            </p>
+          </div>
+          <h3 style="margin-top: 2rem; margin-bottom: 0.3rem">More Status</h3>
+          <div class="status-row">
+            <button
+              class="pill-btn"
+              onclick="location.href='subjects.html'; return false;"
+            >
+              View Subjects
+            </button>
+            <button
+              class="pill-btn"
+              onclick="location.href='courses.html'; return false;"
+            >
+              View Courses
+            </button>
+            <button
+              class="pill-btn"
+              onclick="location.href='credits.html'; return false;"
+            >
+              Credits
+            </button>
+            <button
+              class="pill-btn"
+              onclick="location.href='timing.html'; return false;"
+            >
+              Timing
+            </button>
+          </div>
+          <h3 style="margin-bottom: 0.6rem">Subjects</h3>
+          <table id="subjects-table">
+            <thead>
+              <tr>
+                <th>Subject Name</th>
+                <th>Credits</th>
+                <th>Timing</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+    <script src="main.js"></script>
+  </body>
+  </html>
+
